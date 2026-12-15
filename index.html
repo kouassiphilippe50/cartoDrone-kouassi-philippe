@@ -1,18 +1,29 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
+  <meta name="description"
+    content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
   <title>Accueil — CartoDrone</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
+
 <body>
-  <header>
+  <header class="entete" id="haut">
     <a href="index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+
+    <nav class="menu" id="menu_principal" aria-label="Menu principal">
       <ul>
         <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="pages/cartographie.html">Cartographie</a></li>
@@ -23,21 +34,30 @@
         <li><a href="pages/contact.html">Contact</a></li>
       </ul>
     </nav>
+
+    <main>
+      <h1> Akwaba<small> sur</small> CartoDrone</h1>
+      <section class="diapo">
+        <div class="font f1">
+          <h2>EXPLORER</h2>
+          <p>Préparez un plan de vol, collectez des images fiables et créez une carte exploitable.</p>
+        </div>
+        <div class="font f2">
+          <h2>OBSERVER</h2>
+          <p>Choisissez le bon emplacement, creusez en sécurité et décrivez chaque horizon.</p>
+        </div>
+        <div class=" font f3">
+          <h2>COMPRENDRE</h2>
+          <p>Interprétez texture, structure, pH et matière organique pour guider vos décisions</p>
+        </div>
+      </section>
   </header>
 
-  <main>
-    <h1>CartoDrone</h1>
-
-    <!-- TODO :
-      Présentez le projet et son intérêt : à quoi sert ce site, pour qui
-      (futurs élèves du cours de pédologie, agriculteurs), ce qu'on y apprend.
-      Donnez un accès direct aux trois catégories (cartographie, fosse,
-      analyses du sol) et à l'outil de recommandation.
-    -->
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · Kouassi Philippe</p>
   </footer>
 </body>
+
 </html>
