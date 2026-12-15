@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,10 +10,17 @@
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header>
     <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+    <button class="buger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav class="menu" aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -26,8 +34,36 @@
   </header>
 
   <main>
-    <h1>À propos</h1>
+    
+    <section class="apropos" id="apropos">
+        <div class="entête-apropos">
+            <div class="haut-titre"><span> Notre démarche</span></div>
+            <h1>Apprendre par l’observation</h1>
+            <p>cartoDrone relie les outils numériques aux gestes du terrain pour rendre la pédologie concrète, visuelle
+              et accessible.</p>
+           </div>
 
+        <div class="contexte">
+          <div>
+            <h2>Former les regards de <em>demain</em></h2>
+            <p>un outil pédagogique pour apprendre,grâce à courtes capsules de vidéos, à cartographier par drone, réaliser une
+        fosse pédologiqie et exploiter les informations du sol.</p>
+              <button class="button" data-page-link="contact">Échanger avec nous <span>→</span></button>
+          </div>
+          <div class="points">
+            <div><span>01</span>
+              <h3>Observer</h3>
+            </div>
+            <div><span>02</span>
+              <h3>Mesurer</h3>
+             </div>
+            <div><span>03</span>
+              <h3>Recommander</h3>
+            </div>
+          </div>
+        </div>
+    
+    </section>
     <!-- TODO :
       Présentez-vous, le contexte du projet (formation, cours de pédologie),
       les partenaires du terrain, les sources de vos données et les crédits
@@ -39,4 +75,5 @@
     <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
+
 </html>
