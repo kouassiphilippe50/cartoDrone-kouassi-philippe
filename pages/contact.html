@@ -1,18 +1,27 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
+  <meta name="description"
+    content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
   <title>Contact — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header>
     <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+    <button class="burger" type="button" aria-expanded="false" aria-controls="Menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav class="menu" aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -26,7 +35,66 @@
   </header>
 
   <main>
-    <h1>Contact</h1>
+    <!--<h1>Nous sommes à votre écoute</h1>
+    <div>
+      <p>Prénom</p>
+      <form class="formulaire" action="/recherche" method="get">
+        <input type="information" placeholder="entrez votre prénom">
+      </form>
+      <form class="formulaire" action="/recherche" method="get">Nom
+        <input type="information" placeholder="entrez votre nom">
+      </form>
+      <p>E-mail</p>
+      <form class="formulaire" action="/recherche" method="get">
+        <input type="email" placeholder="entrez votre e-mail">
+      </form>
+      <p>Message</p>
+      <form class="formulaire" action="/recherche" method="get">
+        <textarea placeholder="entrez votre message"></textarea>
+      </form>
+      <p>j’accèpte que mes informations soient utilisées pour répondre à ma demande.</p>
+      <form class="formulaire" action="/recherche" method="get">
+        <input type="checkbox"
+          placeholder="j’accepte que mes informations soient utilisées pour répondre à ma demande.">
+      </form>
+      <button class="bouton" type="submit" aria-label="merci d'etre passé">Envoyer ma demande</button>-->
+
+
+    <section class="contact">
+      <div class="mini-titre">
+        <h1>Nous sommes à votre écoute</h1>
+      </div>
+      <div class="contact-info">
+        <form class="formulaire" id="formulaire">
+          <div class="formule">
+            <label>Prénom<input required name="firstname" placeholder="votre prénom"></label>
+            <label>Nom<input required name="lastname" placeholder="votre Nom"></label>
+          </div>
+          <label>Adresse e-mail<input type="email" required name="email" placeholder="@dfs.com"></label>
+
+          <div class="formule">
+            <label>vous êtes<select required name="profile">
+                <option value="" selected disabled>Sélectionner</option>
+                <option>Étudiant·e</option>
+                <option>Enseignant·e</option>
+                <option>Agronome</option>
+                <option>Autre</option>
+              </select></label>
+            <label>Sujet<select required name="subject">
+                <option value="" selected disabled>Choisir un sujet</option>
+                <option>Cartographie</option>
+                <option>Fosse pédologique</option>
+                <option>Analyse du sol</option>
+                <option>Partenariat</option>
+              </select></label>
+          </div>
+          <label>Message<textarea required name="message" rows="4" placeholder="votre message"></textarea></label>
+          <label class="checkbox"><input type="checkbox" required ><span>J’accepte que mes informations soient
+              utilisées pour répondre à ma demande.</span></label>
+          <button class="button" type="submit">Envoyer ma demande <span>→</span></button>
+        </form>
+      </div>
+    </section>
 
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
@@ -40,4 +108,5 @@
     <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
+
 </html>
