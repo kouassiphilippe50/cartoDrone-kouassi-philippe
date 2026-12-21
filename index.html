@@ -14,7 +14,9 @@
 
 <body>
   <header class="entete" id="haut">
-    <a href="index.html">CartoDrone</a>
+    
+    <a class="logo" href="index.html">
+      <img src="images/image.png" width="20px" height="20px"><span>Carto</span><span class="lg">Drone</span></a>
 
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
       <span class="burger-barre" aria-hidden="true"></span>
@@ -23,7 +25,7 @@
       <span class="sr-only">Menu</span>
     </button>
 
-    <nav class="menu" id="menu_principal" aria-label="Menu principal">
+    <nav class="menu" id="menu-principal" aria-label="Menu principal">
       <ul>
         <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="pages/cartographie.html">Cartographie</a></li>
@@ -37,27 +39,45 @@
   </header>
 
   <main>
-    <section class="diapo">
-    <h1> Akwaba<small> sur</small> CartoDrone</h1>
+    
+    <section class="diapo" id="diapo">
+      
 
-    <div class="font f1">
-      <h2>EXPLORER</h2>
-      <p>Préparez un plan de vol, collectez des images fiables et créez une carte exploitable.</p>
-    </div>
-    <div class="font f2">
-      <h2>OBSERVER</h2>
-      <p>Choisissez le bon emplacement, creusez en sécurité et décrivez chaque horizon.</p>
-    </div>
-    <div class=" font f3">
-      <h2>COMPRENDRE</h2>
-      <p>Interprétez texture, structure, pH et matière organique pour guider vos décisions</p>
-    </div>
+      <div class="font f1">
+        <h1> Akwaba<small> sur </small> <span class="logo"> Carto</span><span class="lg">Drone</span></h1>
+        <h2>EXPLORER</h2>
+        <p>Préparez un plan de vol, collectez des images fiables et créez une carte exploitable.</p>
+        <a class="button" href="pages/cartographie.html">Cartographie <span>→</span></a>
+      </div>
+      <div class="font f2">
+        <h1> Akwaba<small> sur </small> <span class="logo"> Carto</span><span class="lg">Drone</span></h1>
+        <h2>OBSERVER</h2>
+        <p>Choisissez le bon emplacement, creusez en sécurité et décrivez chaque horizon.</p>
+        <a class="button" href="pages/fosse.html">Fosse pédologique <span>→</span></a>
+      </div>
+      <div class=" font f3">
+        <h1> Akwaba<small> sur </small> <span class="logo"> Carto</span><span class="lg">Drone</span></h1>
+        <h2>COMPRENDRE</h2>
+        <p>Interprétez texture, structure, pH et matière organique pour guider vos décisions</p>
+        <a class="button" href="pages/analyses.html">Analyses <span>→</span></a>
+      </div>
     </section>
 
 
   </main>
 
   <footer>
+    <div class="pied de page">
+      <a href="index.html"><span>carto</span><span class="1">Drone</span></a>
+      <p>Du drone au sol, analyser pour mieux recommander.</p>
+
+      <div class="footer-nav">
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="contacts.html">Contact</a>
+      </div>
+    </div>
+
     <p>CartoDrone · Brief 3 · Décembre 2026 · Kouassi Philippe</p>
   </footer>
 </body>

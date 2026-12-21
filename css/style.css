@@ -18,13 +18,201 @@
    ========================================================= */
 
 /* ===== VARIABLES : charte graphique ===== */
+:root {
+  --crème: #F8F6EE;
+  --vert: #4C7C4C;
+  --vert-foncé: #2E4D2E;
+  --beige: #A67C52;
+  --beige-foncé: #5C3A21;
+  --font-family: "DM Sans", sans-serif;
+  --font-size-body: 16px;
+  --font-size-h1: 2rem;
+  --font-size-h2: 1.5rem;
+  --font-size-h3: 1.25rem;
+  --line-height-body: 1.5;
+  --yellow:#ECC00E;
+  --blanc:#FFFFFF;
+  
+}
 
 
 /* ===== BASE ===== */
 
+body {
+  margin:0;
+  padding:0;
+  font-family: var(--font-family);
+  color:var(--blanc);
+}
+
+a {
+  text-decoration: none;
+  color:inherit;
+}
+img {
+  max-width:100%;
+}
+.lg {
+  color:var(--yellow);
+}
+
+.sr-only {
+  position: absolute;
+  left:-9999px;
+}
+/* ---------- 2. En-tête (logo + burger) ---------- */
+.entete {
+    position: sticky;            /* sert de repère pour placer le menu dessous */
+    display: flex;
+    flex-direction: column;                 /* met le logo et le burger sur la même ligne */
+    justify-content: space-between;/* logo à gauche, burger à droite */
+    align-items: center;           /* centre verticalement */
+    padding: 12px 16px;
+    background-color: var(--vert-foncé);
+}
+
+/* ".entete .logo" = le logo qui est dans l'en-tête */
+.entete .logo {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 20px;
+    font-weight: bold;
+}
+/* ---------- 3. Bouton burger (3 barres) ---------- */
+.burger {
+    background: none;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.burger-barre {
+    display: block;
+    width: 26px;
+    height: 3px;
+    margin: 5px 0;
+    background-color: white;
+}
+
+
+/* Contour visible quand on navigue au clavier (accessibilité) */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--jaune);
+    outline-offset: 3px;
+}
+/* ---------- 4. Menu ---------- */
+/* Sur téléphone, le menu est caché */
+.menu {
+    display: none;
+    position: absolute;            /* se place par-dessus la page... */
+    top: 100%;                     /* ...juste EN DESSOUS de l'en-tête */
+    left: 0;
+    width: 100%;
+    background-color:var(--vert-foncé);
+    z-index: 10;
+}
+
+/* Quand le JavaScript ajoute la classe "ouvert", le menu apparaît */
+.menu.ouvert {
+    display: block;
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu a {
+    display: block;
+    padding: 15px 20px;
+    border-top: 1px solid #2e5a4a;
+}
+
+.menu a:hover {
+    color: #f2c14e;
+}
+
 
 /* ===== EN-TÊTE ET MENU ===== */
 
+
+
+.diapo {
+  position: relative; /* superposer les images */
+  height:100vh; /* hauteur de la section */
+  overflow:hidden; /* cacher les parties des images qui depassent de la section */
+}
+
+.font{
+  display:flex;
+  flex-direction:column;
+  position:absolute; /* superposer les images */
+  background-size:cover; /* couvre toute  etre deformer*/
+  background-position:center;/* centre l'image*/
+  opacity:0;
+  animation:fondu 18s infinite;/* tourner en boucle*/
+  inset:0; /*remplir toute la section haut bas gauche droite*/
+  align-items:center; /*centre le texte verticalement*/
+  justify-content:center; /*centre le texte horizontalement*/
+  gap: 12px;
+}
+.font h1{
+  font-size:24px;
+  color: var(--vert);
+}
+.font h2{
+    font-size: 32px;
+    color: var(--yellow);
+}
+.font p {
+  font-size: 18px;
+}
+.button {
+  display:inline-block;
+  color:var(--vert-foncé);
+  font-weight:bold;
+  background-color:var(--yellow);
+  padding:0.5rem 1rem;
+  border-radius:1.5rem;
+}
+.button:hover {
+  background-color: var(--beige-foncé);
+}
+@keyframes fondu{
+  0%{opacity:0;} /*invisible au debut*/
+ 5%{opacity:1;} /*apparaitre progressivement*/
+ 25%{opacity:1;} /*reste visible*/
+ 30%{opacity:0;} /*disparaitre progressivement*/
+ 100%{opacity:0;} /*reste invisible jusqu'au prochain cycle*/
+}
+
+.f1 {
+  background-image:url(../images/dan-meyers-IQVFVH0ajag-unsplash.jpg);
+  animation-delay:0s;
+}
+.f2 {
+  background-image:url(../images/dan-meyers-IQVFVH0ajag-unsplash.jpg);
+  animation-delay:6s;
+}
+.f3 {
+  background-image:url(../images/lukas-vanatko-fOF3v1VDouw-unsplash.jpg);
+  animation-delay:12s;
+}
+/* ---------- 6. Pied de page ---------- */
+footer {
+    padding: 20px 16px;
+    background-color: #0c241d;
+    text-align: center;
+}
+
+footer > div {
+    margin-bottom: 15px;
+}
+
+.footer-nav a {
+    margin: 0 8px;
+}
 
 /* ===== CONTENU ===== */
 
@@ -36,3 +224,48 @@
 
 
 /* ===== RESPONSIVE ===== */
+
+
+
+
+
+/* ==========================================
+   7. ORDINATEUR (écran de 1000px ou plus)
+   Ces règles remplacent celles du dessus
+   seulement sur grand écran.
+   ========================================== */
+@media (min-width: 1000px) {
+
+    .entete {
+        padding: 12px 48px;
+    }
+
+    /* On cache le burger */
+    .burger {
+        display: none;
+    }
+
+    /* Le menu devient visible, en ligne */
+    .menu {
+        display: block;
+        position: static;
+        width: auto;
+    }
+
+    .menu ul {
+        display: flex;             /* liens côte à côte */
+    }
+
+    .menu a {
+        padding: 10px 14px;
+        border-top: none;
+    }
+
+    .font {
+        padding: 0 10%;
+    }
+
+    .font h1 {
+        font-size: 40px;
+    }
+}

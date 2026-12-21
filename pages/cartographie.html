@@ -1,32 +1,104 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
+  <meta name="description"
+    content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
   <title>Cartographie — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+   <header class="entete" id="haut">
+    
+    <a class="logo" href="index.html">
+      <img src="images/image.png" width="20px" height="20px"><span>Carto</span><span class="lg">Drone</span></a>
+
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+
+    <nav class="menu" id="menu-principal" aria-label="Menu principal">
       <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="index.html" aria-current="page">Accueil</a></li>
+        <li><a href="pages/cartographie.html">Cartographie</a></li>
+        <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+        <li><a href="pages/analyses.html">Analyses du sol</a></li>
+        <li><a href="pages/recommandation.html">Recommandation</a></li>
+        <li><a href="pages/a-propos.html">À propos</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+
+    <section class="page-visuel" id="cartographie">
+
+      <div class="contenu-page">
+
+        <div class="sous"><span>Module 01 </span> </div>
+        <h1>Cartographie d' une parcelle par drone</h1>
+
+      </div>
+
+
+
+
+      <div class="mise en page">
+
+        <div class="mini-titre">Méthode pas à pas</div>
+
+        <div class="etapes">
+          <div class="etape"><span class="etape-index">1</span>
+            <strong>Préparer la mission</strong>
+            <small>Délimitez la zone, vérifiez la météo et la réglementation. Positionnez des points de contrôle au
+              sol.</small>
+          </div>
+          <div class="etape"><span class="etape-index">2</span>
+            <strong>Paramétrer le vol</strong>
+            <small>Visez 70 à 80 % de recouvrement, une hauteur constante et une trajectoire en grille.</small>
+          </div>
+          <div class="etape"><span class="etape-index">3</span>
+            <strong>Collecter les images</strong>
+            <small>Contrôlez l’exposition, la netteté et la couverture avant de quitter la parcelle..</small>
+          </div>
+          <div class="etape"><span class="etape-index">4</span>
+            <strong>Produire la carte</strong>
+            <small>Alignez les photos, générez l’orthomosaïque puis repérez les zones homogènes et les
+              anomalies.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <aside class="capsule">
+      <div class="mini-titre">Capsule vidéo</div>
+      <video controls>
+        <source src="videos/cartographie.mp4" type="video/mp4">
+        le navigateur ne supporte pas la lecture de vidéos.
+      </video>
+    </aside>
+  
+
+    <section class="suivant-page">
+      <div class="contenu">
+        <span>Étape suivante</span>
+        <h2>Descendre sous la surface</h2>
+          <a class="bouton" href="fosse.html"> Voir la fosse</a>
+       
+      </div>
+    </section>
+
+
 
     <!-- TODO :
       Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
@@ -36,8 +108,20 @@
     -->
   </main>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+ <footer>
+    <div class="pied de page">
+      <a href="index.html"><span>carto</span><span class="1">Drone</span></a>
+      <p>Du drone au sol, analyser pour mieux recommander.</p>
+
+      <div class="footer-nav">
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="contacts.html">Contact</a>
+      </div>
+    </div>
+
+    <p>CartoDrone · Brief 3 · Décembre 2026 · Kouassi Philippe</p>
   </footer>
 </body>
+
 </html>
